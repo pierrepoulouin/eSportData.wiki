@@ -1,5 +1,10 @@
 # eSportData wiki
 
+## Logo
+<p align="center">
+<img src="https://github.com/pierrepoulouin/eSportData/blob/master/project-resources/Logo_esportdata.png" width="150">
+</p>
+
 ## Pitch 
 
 > **eSportData** est une API basé sur les events eSport, elle permettra à des joueurs occasionnelles ou expérimentés de pouvoir créer leur propres événements
