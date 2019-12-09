@@ -7,4 +7,7 @@
 <p align="center">
 <img src="https://github.com/pierrepoulouin/eSportData/blob/master/project-resources/esport.jpg" width="250" alt="Starter kit">
 </p>
+
+<b> Pourquoi utiliser eSportData ? </b>
+L’esport prend de l’ampleur depuis maintenant presque 10 ans d’une manière exponentielle, pourtant il y a encore peu d’applications qui permettent d’organiser ou tout simplement d’avoir une vision d’ensembles des événements eSportifs efficacement.
  
